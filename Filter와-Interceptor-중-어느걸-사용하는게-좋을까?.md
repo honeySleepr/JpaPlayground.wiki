@@ -18,6 +18,8 @@
 단점 : 특정 uri들을 손쉽게 제외시키는 메서드가 없다.  
 ✅ `OncePerRequestFilter`를 구현하면 `shouldNotFilter()` 메서드를 통해 uri들을 제외 시킬 수 있다.
 
+<br>
+
 > 종합해 봤을 때, 필터의 단점은 Map과 `shouldNotFilter()`를 이용해 해결할 수 있을 것 같고, 인터셉터 보다 앞단에서 처리되는 장점도 있으니  
 **필터**로 통합하는게 좋을 것 같다 
 
