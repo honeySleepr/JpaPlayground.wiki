@@ -1,4 +1,4 @@
-# [고민 & 트러블슈팅](https://github.com/honeySleepr/JpaPlayground/wiki#%EA%B3%A0%EB%AF%BC-%ED%95%9C-%EA%B2%83)
+# 고민 & 트러블슈팅
 
 [@SpringBootTest 중 @ConfigurationProperties 클래스 초기화 문제](https://github.com/honeySleepr/JpaPlayground/wiki/@SpringBootTest-%EC%A4%91-@ConfigurationProperties-%ED%81%B4%EB%9E%98%EC%8A%A4-%EC%B4%88%EA%B8%B0%ED%99%94-%EB%AC%B8%EC%A0%9C)  
 
