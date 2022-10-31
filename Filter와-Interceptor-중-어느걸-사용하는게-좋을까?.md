@@ -6,6 +6,7 @@
 2번의 경우 {"/login/**", "/refresh-token", "/*.ico", "/error", "/css/**"}를 **제.외.한 나머지 요청**에 대해서 처리해주어야 한다.
 
 ### Interceptor와 Filter 비교 
+둘다 Bean으로 등록되며, Bean 주입도 가능하다
 
 **인터셉터**
 
