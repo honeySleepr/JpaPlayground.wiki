@@ -11,6 +11,6 @@
 [Refresh Token 재발급은 언제 해야할까](https://github.com/honeySleepr/JpaPlayground/wiki/Refresh-Token-%EC%9E%AC%EB%B0%9C%EA%B8%89%EC%9D%80-%EC%96%B8%EC%A0%9C%ED%95%B4%EC%95%BC%ED%95%A0%EA%B9%8C)
 
 
-[Login 에러 메시지는 자세한 게 좋을까?](https://github.com/honeySleepr/JpaPlayground/wiki/Login-%EC%97%90%EB%9F%AC-%EB%A9%94%EC%84%B8%EC%A7%80%EB%8A%94-%EC%9E%90%EC%84%B8%ED%95%9C%EA%B2%8C-%EC%A2%8B%EC%9D%84%EA%B9%8C%3F)
+[Login 에러 메시지는 자세한 게 좋을까?](https://github.com/honeySleepr/JpaPlayground/wiki/Login-%EC%97%90%EB%9F%AC-%EB%A9%94%EC%84%B8%EC%A7%80%EB%8A%94-%EC%9E%90%EC%84%B8%ED%95%9C-%EA%B2%8C-%EC%A2%8B%EC%9D%84%EA%B9%8C%3F)
 
 
