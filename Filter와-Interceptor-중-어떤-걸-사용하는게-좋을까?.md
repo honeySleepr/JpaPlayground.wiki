@@ -21,7 +21,15 @@
 
 <br>
 
-> 종합해 봤을 때, 필터의 단점은 Map과 `shouldNotFilter()`를 이용해 해결할 수 있을 것 같고, 인터셉터 보다 먼저 처리되는 장점도 있으니 **필터**로 통합하는게 좋을 것 같다 
+> ~종합해 봤을 때, 필터의 단점은 Map과 `shouldNotFilter()`를 이용해 해결할 수 있을 것 같고, 인터셉터 보다 먼저 처리되는 장점도 있으니 **필터**로 통합하는게 좋을 것 같다~
 
+### UPDATE
 
+필터로 합치려고 했으나 귀찮은 점을 또 발견했다
+
+- 필터에서 던진 에러는 `@ControlllerAdvice`가 못 잡기 때문에,   
+Exception을 잡아서 `ExceptionHandler`로 전달하는 필터와 `@Configuration` 파일을 또 만들어줘야해서[(링크)](https://stackoverflow.com/a/55864206/17365237)
+쓸데없이 복잡해진다
+
+**그래서 다시 Filter와 Interceptor로 나누기로 하였다.**
 
