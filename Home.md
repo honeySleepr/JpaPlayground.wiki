@@ -13,6 +13,6 @@
 
 [Login 에러 메시지는 자세한 게 좋을까?](https://github.com/honeySleepr/JpaPlayground/wiki/Login-%EC%97%90%EB%9F%AC-%EB%A9%94%EC%84%B8%EC%A7%80%EB%8A%94-%EC%9E%90%EC%84%B8%ED%95%9C-%EA%B2%8C-%EC%A2%8B%EC%9D%84%EA%B9%8C%3F)
 
-[단일 DTO와 Slice<DTO>를 모두 수용할 수 있는 CommonResponse를 만드려면..?]
+[단일 DTO와 Slice를 모두 수용할 수 있는 CommonResponse를 만드려면?(실패)](https://github.com/honeySleepr/JpaPlayground/wiki/%EB%8B%A8%EC%9D%BC-DTO%EC%99%80-Slice%EB%A5%BC-%EB%AA%A8%EB%91%90-%EC%88%98%EC%9A%A9%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8A%94-CommonResponse%EB%A5%BC-%EB%A7%8C%EB%93%9C%EB%A0%A4%EB%A9%B4%3F(%EC%8B%A4%ED%8C%A8))
 
 
