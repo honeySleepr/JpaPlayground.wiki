@@ -34,7 +34,8 @@ public class Member {
 }
 ```
 
-- 위와 같이 `OneToMany` 관계인 `Team`, `Member` Entity가 있을 때
+- 위와 같이 `OneToMany` 관계인 `Team`, `Member` Entity가 있을 때 
+<br> 
 
 ```java
 @Service
