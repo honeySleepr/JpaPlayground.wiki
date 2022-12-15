@@ -99,5 +99,5 @@ memberList의 size가 `1`일 줄 알았는데 `2`가 나왔다. (같은 객체�
 `memberRepository.save()`를 호출하기 전에 memberList가 영속성 컨텍스트에서 관리하는 상태가 되도록 하면 된다.
 
 - `Team`을 가져올 때 `Member`를 **fetch join**으로 가져온다
-- 또는 `memberRepository.save()` 메서드 호출 전 bookmarks를 초기화한다
-    - ex: `product.getBookmarks().size()` 호출.
+- 또는 `memberRepository.save()` 메서드 호출 전 memberList를 초기화한다
+    - ex: `team.getMemberList().size()` 호출.
